@@ -1,4 +1,4 @@
-module github.com/xmidt-org/sallust
+module github.com/rdkcentral/sallust
 
 go 1.26
 
