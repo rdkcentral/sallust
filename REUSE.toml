@@ -1,7 +1,7 @@
 version = 1
-SPDX-PackageName = "themis"
+SPDX-PackageName = "sallust"
 SPDX-PackageSupplier = "John Bass <john_bass2@cable.comcast.com>"
-SPDX-PackageDownloadLocation = "https://github.com/rdkcentral/themis"
+SPDX-PackageDownloadLocation = "https://github.com/rdkcentral/sallust"
 
 [[annotations]]
 path = "NOTICE"
